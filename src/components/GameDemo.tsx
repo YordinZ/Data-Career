@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { Dices, Play, RotateCcw } from 'lucide-react';
 
 interface Player {
