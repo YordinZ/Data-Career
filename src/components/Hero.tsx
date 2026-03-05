@@ -4,7 +4,7 @@ import { MarioCoinIcon } from "./MarioCoinIcon";
 export function CatEasterEgg() {
   return (
     <a
-      href="https://yordinz.github.io/PORTFOLIO/#projects"
+      href="https://yordinz.github.io/PORTFOLIO/"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Go to portfolio projects"
